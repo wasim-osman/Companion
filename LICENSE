@@ -1,0 +1,22 @@
+Companion — Proprietary Evaluation License
+Copyright © 2026 Wasim Osman. All rights reserved.
+
+This software is provided as a time-limited BETA for personal evaluation only.
+
+You MAY:
+  • Download and run the provided build to evaluate it.
+
+You MAY NOT, without prior written permission:
+  • Redistribute, sublicense, or sell this software or the source code.
+  • Modify the source code, including removing or altering the beta expiry.
+  • Use it in production or rely on it as a system of record.
+
+This build stops functioning after October 1, 2026.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+USE OF THE SOFTWARE.
+
+Third-party components (e.g. FluidAudio) remain under their own licenses.
